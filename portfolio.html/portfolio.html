@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:50px 20px;
+    color:white;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    margin-top:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Sections */
+section{
+    width:85%;
+    max-width:1000px;
+    margin:25px auto;
+    padding:30px;
+    background:rgba(255,255,255,0.95);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+section h2{
+    color:#6a11cb;
+    margin-bottom:20px;
+    border-bottom:3px solid #6a11cb;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* Profile Image */
+img{
+    display:block;
+    margin:20px auto;
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #6a11cb;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Skills */
+ul{
+    list-style:none;
+}
+
+li{
+    background:linear-gradient(45deg,#045e77,#0072ff);
+    color:white;
+    margin:10px 0;
+    padding:12px;
+    border-radius:10px;
+    font-weight:500;
+}
+
+/* Projects */
+article{
+    background:linear-gradient(135deg,#dd15a1,#fad0c4);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+article:hover{
+    transform:translateY(-5px);
+}
+
+article h3{
+    margin-bottom:10px;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#6a11cb;
+    color:white;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f4f4f4;
+}
+
+/* Form */
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    background:#f0f0f0;
+}
+
+input[type="submit"]{
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:25px;
+    color:white;
+    font-weight:500;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    section{
+        width:95%;
+    }
+}
+    </style>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Adhya Singh</h1>
+        <p>B.Tech Student | Future Researcher | Web Developer</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#education">Education</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="20251004_125658.jpg" alt="My Photo" width="200">
+        <p>
+            Hello! I am Adhya, a B.Tech student passionate about
+            Computer Science, Research, Web Development, AI,
+            and building technologies that can help humanity.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>C Programming</li>
+            <li>Java</li>
+            <li>Problem Solving</li>
+            <li>Critical Thinking</li>
+            <li>Resolving a situation</li>
+            <li>Gaining knowledge</li>
+
+
+            
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        
+
+        <article>
+            <h3>Portfolio Website</h3>
+            <p>
+                My personal website showcasing skills,
+                achievements, and projects.
+            </p>
+        </article>
+
+        
+    </section>
+
+    <hr>
+
+    
+        <section id="education">
+    <h2>Education</h2>
+
+    <table>
+        <tr>
+            <th>Class / Degree</th>
+            <th>Board </th>
+            <th>Institute / School</th>
+            <th>Place</th>
+            <th>Percentage / CGPA</th>
+        </tr>
+
+        <tr>
+            <td>10th</td>
+            <td>ICSE</td>
+            <td>St. Marry's Convent School</td>
+            <td>Ghaziabad, Uttar Pradesh</td>
+            <td>95.6%</td>
+        </tr>
+
+        <tr>
+            <td>12th</td>
+            <td>CBSE</td>
+            <td>Delhi Public School Ghaziabad</td>
+            <td>Ghaziabad,Meerut Road, Uttar Pradesh</td>
+            <td>85%</td>
+        </tr>
+
+        <tr>
+            <td>B.Tech (Computer Science)</td>
+            <td>AICTE</td>
+            <td>Hemvati Nandan Bahuguna Garhwal Univerity</td>
+            <td>Shrinagar, Uttarakhand</td>
+            <td>Currently Persuing</td>
+        </tr>
+
+    </table>
+</section>
+    
+
+    <hr>
+
+<section id="contact">
+    <h2>Connect With Me</h2>
+
+    <p>Email: singhadhya2412@gmai.com</p>
+    <p>Phone: +91 7678385882</p>
+
+    <a href="https://github.com/singhadhya2412-netizen">GitHub</a><br>
+    <a href="https://linkedin.com/in/adhya-s-a73448335">LinkedIn</a><br>
+    <a href="https://www.duolingo.com/profile/immersed.." target="_blank">Duolingo</a>
+</section>
+
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Adhya Singh. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+</body>
+</html>
