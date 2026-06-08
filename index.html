@@ -116,11 +116,15 @@ article h3{
 }
 
 /* Table */
-table{
-    width:100%;
+
+table
+{
+     width:100%;
     border-collapse:collapse;
-    overflow:hidden;
     border-radius:15px;
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
 }
 
 th{
@@ -176,6 +180,10 @@ footer{
         font-size:2rem;
     }
 
+    header p{
+        font-size:1rem;
+    }
+
     nav a{
         display:block;
         margin:10px 0;
@@ -183,18 +191,27 @@ footer{
 
     section{
         width:95%;
+        padding:20px;
+    }
+
+    img{
+        width:130px;
+        height:130px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    th,td{
+        padding:10px;
+        font-size:14px;
     }
 }
     </style>
-</head>
-<body>
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>My Portfolio</title>
-</head>
-<body>
+
 
     <header>
         <h1>Adhya Singh</h1>
@@ -304,9 +321,20 @@ footer{
 
 <section id="contact">
     <h2>Connect With Me</h2>
-
-    <p>Email: singhadhya2412@gmai.com</p>
-    <p>Phone: +91 7678385882</p>
+    
+    <p>
+    Email:
+    <a href="mailto:singhadhya2412@gmail.com">
+        singhadhya2412@gmail.com
+    </a>
+    </p>
+    
+    <p>
+    Phone:
+    <a href="tel:+917678385882">
+        +91 7678385882
+    </a>
+    </p>
 
     <a href="https://github.com/singhadhya2412-netizen">GitHub</a><br>
     <a href="https://linkedin.com/in/adhya-s-a73448335">LinkedIn</a><br>
@@ -322,5 +350,4 @@ footer{
 
 </body>
 </html>
-</body>
-</html>
+
